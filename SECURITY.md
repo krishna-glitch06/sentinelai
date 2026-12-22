@@ -10,7 +10,8 @@
 
 Please **do not** open a public issue for security problems. Instead, use the
 repository's **Security → Report a vulnerability** private advisory flow, or
-contact the maintainer directly. Include:
+email the maintainer directly at [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
+(Krishna Thakur). Include:
 
 - A description of the issue and its impact
 - Steps to reproduce (proof of concept if possible)

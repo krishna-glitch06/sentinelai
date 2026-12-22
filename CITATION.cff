@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use SentinelAI in research, teaching or a project, please cite it using this metadata."
+type: software
+title: "SentinelAI — Autonomous Cybersecurity Intelligence System"
+abstract: >-
+  A full-stack security operations platform that turns logs and network flows
+  into explainable ML and rule-based detections, correlated multi-stage attack
+  chains, threat-intelligence research, autonomous SOC investigations and
+  Markdown incident reports.
+authors:
+  - family-names: Thakur
+    given-names: Krishna
+    email: "25thakurkj@rbunagpur.in"
+    website: "https://github.com/krishna-glitch06"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/krishna-glitch06/sentinelai"
+url: "https://github.com/krishna-glitch06/sentinelai"
+keywords:
+  - cybersecurity
+  - security-operations
+  - SOC
+  - threat-detection
+  - anomaly-detection
+  - machine-learning
+  - incident-response
+  - threat-intelligence
+  - MITRE-ATTACK
+  - FastAPI
+  - React
+  - TypeScript

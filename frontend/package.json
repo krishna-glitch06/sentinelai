@@ -5,6 +5,11 @@
   "description": "SentinelAI - autonomous cybersecurity intelligence console (React + TypeScript + Vite)",
   "type": "module",
   "license": "MIT",
+  "author": {
+    "name": "Krishna Thakur",
+    "email": "25thakurkj@rbunagpur.in",
+    "url": "https://github.com/krishna-glitch06"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

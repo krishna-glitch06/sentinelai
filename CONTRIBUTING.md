@@ -9,7 +9,7 @@ workflow, coding standards and test expectations.
 2. Backend (Python 3.12+):
    ```bash
    cd backend
-   uv sync --dev        # or: python -m venv .venv && pip install -e ".[dev]"
+   uv sync --extra dev  # or: python -m venv .venv && pip install -e ".[dev]"
    ```
 3. Frontend (Node 20+):
    ```bash
@@ -26,12 +26,11 @@ workflow, coding standards and test expectations.
 ```bash
 # Backend
 cd backend
-ruff check .
-pytest
+uv run ruff check .
+uv run pytest -q
 
 # Frontend
 cd frontend
-npm run lint
 npm run typecheck
 npm run test
 npm run build
@@ -60,3 +59,5 @@ CI runs the same checks on every pull request.
 
 Open an issue with reproduction steps, expected vs. actual behaviour, and your
 environment details. For security issues, follow [SECURITY.md](SECURITY.md).
+You can also contact the maintainer, Krishna Thakur, at
+[25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in).

@@ -28,7 +28,8 @@ Examples of unacceptable behaviour:
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behaviour may be
-reported to the maintainer through the repository's private contact channels.
-All complaints will be reviewed and investigated promptly and fairly.
+reported to the maintainer, Krishna Thakur, privately at
+[25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in). All complaints will be
+reviewed and investigated promptly and fairly.
 
 This Code of Conduct is adapted from the Contributor Covenant, version 2.1.

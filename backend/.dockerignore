@@ -1,0 +1,20 @@
+# Virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Runtime data and local secrets (never baked into images)
+data/
+.env
+.env.*
+!.env.example
+
+# Not needed in the build context
+tests/
+Dockerfile
+.dockerignore

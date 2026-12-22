@@ -1,0 +1,71 @@
+name: Bug report
+description: Report something that is not working as expected in SentinelAI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. **Do not** include real secrets, API keys or sensitive production logs in this issue. For security vulnerabilities, follow the [Security Policy](https://github.com/krishna-glitch06/sentinelai/blob/main/SECURITY.md) instead of opening a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact page, API endpoint or CLI command and the sample input used.
+      placeholder: |
+        1. Start backend with `uv run sentinelai serve --reload`
+        2. Open http://localhost:5173/...
+        3. See error
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Backend API
+        - Detection engine / ML
+        - Correlation / incidents
+        - SOC agent / reports
+        - Threat intelligence
+        - Frontend console
+        - Docker / deployment
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SentinelAI version / commit
+      placeholder: "1.0.0 or commit SHA"
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python, Node.js, browser and whether you ran locally or with Docker.
+      placeholder: "Windows 11, Python 3.12, Node 22, Chrome, local dev server"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Backend traceback, browser console output or a screenshot. Remove any secrets first.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this has not been reported already.
+          required: true
+        - label: I have removed any secrets, tokens or sensitive data from this report.
+          required: true

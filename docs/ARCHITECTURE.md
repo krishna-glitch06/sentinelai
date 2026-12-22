@@ -1,5 +1,7 @@
 # Architecture
 
+> Part of SentinelAI — developed by **Krishna Thakur** · [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
+
 SentinelAI is a monorepo with a FastAPI backend that owns all detection, correlation and intelligence logic, and a React single-page console that visualises and operates on it. Everything runs offline with safe defaults; optional LLM and NVD integrations are additive and never required.
 
 ## 1. System context

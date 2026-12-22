@@ -1,5 +1,7 @@
 # API Reference
 
+> Part of SentinelAI — developed by **Krishna Thakur** · [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
+
 Base URL (default): `http://localhost:8000/api/v1`
 
 Interactive, always-current documentation is generated from the FastAPI schemas:

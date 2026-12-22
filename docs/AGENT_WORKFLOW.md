@@ -1,5 +1,7 @@
 # Autonomous SOC Agent & Reporting
 
+> Part of SentinelAI — developed by **Krishna Thakur** · [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
+
 SentinelAI's autonomous SOC analyst turns a correlated incident into an auditable investigation and a complete incident dossier. It is **deterministic by default**: seven tool-style steps run over the stored evidence in a fixed, inspectable order, and every step records its inputs, summary, findings and structured data. When an OpenAI-compatible LLM is configured, it adds a narrative on top of those findings — it never replaces them and never blocks the investigation.
 
 ```mermaid

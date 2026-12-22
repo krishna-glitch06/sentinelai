@@ -194,6 +194,32 @@
   font-size: 10.5px;
   color: var(--faint);
 }
+.sidebar-credit {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 10px;
+  padding: 9px 4px 0;
+  border-top: 1px dashed rgba(148, 163, 184, 0.14);
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--faint);
+}
+.sidebar-credit strong {
+  color: var(--text-2);
+  font-weight: 600;
+}
+.sidebar-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: fit-content;
+  max-width: 100%;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  transition: color 0.15s ease;
+}
+.sidebar-credit a:hover { color: var(--accent); }
 
 .sidebar-scrim { display: none; }
 
@@ -294,6 +320,19 @@
   border-top: 1px solid rgba(148, 163, 184, 0.08);
 }
 .app-footer span { display: inline-flex; align-items: center; gap: 5px; }
+.app-footer .footer-credit { color: var(--faint); }
+.app-footer .footer-credit strong { color: var(--muted); font-weight: 600; }
+.app-footer .footer-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: rgba(148, 163, 184, 0.35);
+  text-underline-offset: 2px;
+  transition: color 0.15s ease;
+}
+.app-footer .footer-credit a:hover { color: var(--accent); }
 
 /* Back link -------------------------------------------------------------- */
 .back-link {

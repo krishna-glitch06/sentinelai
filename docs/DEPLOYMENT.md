@@ -1,5 +1,7 @@
 # Deployment Guide
 
+> Part of SentinelAI — developed by **Krishna Thakur** · [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
+
 SentinelAI runs fully offline with zero configuration. This guide covers local development, Docker Compose, production hardening and troubleshooting.
 
 ## 1. Prerequisites

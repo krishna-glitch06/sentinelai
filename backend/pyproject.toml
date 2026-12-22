@@ -5,7 +5,7 @@ description = "SentinelAI - autonomous cybersecurity intelligence backend (detec
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
-authors = [{ name = "Krishna", email = "25thakurkj@rbunagpur.in" }]
+authors = [{ name = "Krishna Thakur", email = "25thakurkj@rbunagpur.in" }]
 dependencies = [
     "fastapi>=0.115.0,<1.0.0",
     "uvicorn[standard]>=0.30.0,<1.0.0",

@@ -1,5 +1,7 @@
 # Detection Engine
 
+> Part of SentinelAI — developed by **Krishna Thakur** · [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
+
 The detection engine turns raw logs and network flows into explained, deduplicated alerts and correlated incidents. It combines four complementary signal sources:
 
 1. **Deterministic rules** — high-precision behavioural signatures.

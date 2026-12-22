@@ -8,6 +8,7 @@ import {
   FileSearch,
   Globe2,
   LayoutDashboard,
+  Mail,
   Menu,
   RefreshCw,
   ShieldAlert,
@@ -152,6 +153,16 @@ export function Layout() {
             <span>{meta?.environment ?? 'local'}</span>
           </div>
         </div>
+
+        <div className="sidebar-credit">
+          <span>
+            Developed by <strong>Krishna Thakur</strong>
+          </span>
+          <a href="mailto:25thakurkj@rbunagpur.in" title="Contact the developer">
+            <Mail size={11} aria-hidden />
+            25thakurkj@rbunagpur.in
+          </a>
+        </div>
       </aside>
 
       <div className="main">
@@ -196,6 +207,14 @@ export function Layout() {
         <footer className="app-footer">
           <span>
             <ShieldCheck size={13} /> SentinelAI — autonomous detection, correlation and investigation
+          </span>
+          <span className="footer-credit">
+            Developed by <strong>Krishna Thakur</strong>
+            <span aria-hidden>·</span>
+            <a href="mailto:25thakurkj@rbunagpur.in" title="Contact the developer">
+              <Mail size={11} aria-hidden />
+              25thakurkj@rbunagpur.in
+            </a>
           </span>
           <span>
             {formatCompactNumber(overview?.events.total ?? 0)} events · {formatCompactNumber(overview?.alerts.total ?? 0)} alerts ·{' '}

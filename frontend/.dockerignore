@@ -1,0 +1,14 @@
+# Installed dependencies and build output are produced inside the image
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local environment files (never baked into images)
+.env
+.env.*
+!.env.example
+
+# Not needed in the build context
+Dockerfile
+.dockerignore

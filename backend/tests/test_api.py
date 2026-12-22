@@ -76,6 +76,10 @@ def test_root_health_and_openapi(client: Any) -> None:
 
     schema = client.get("/openapi.json")
     assert schema.status_code == 200
+    info = schema.json()["info"]
+    assert info["contact"]["name"] == "Krishna Thakur"
+    assert info["contact"]["email"] == "25thakurkj@rbunagpur.in"
+    assert info["license"]["name"] == "MIT"
     paths = schema.json()["paths"]
     for expected in (
         f"{API}/ingest",

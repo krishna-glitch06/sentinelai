@@ -9,7 +9,9 @@ All bundled demo telemetry is **synthetic and safe**: only documentation IP rang
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](backend/pyproject.toml)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)](backend/pyproject.toml)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](frontend/package.json)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](frontend/package.json)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](frontend/package.json)
+
+**Developed by [Krishna Thakur](https://github.com/krishna-glitch06)** · [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
 
 ![SentinelAI incident dossier](docs/screenshots/incident-detail.png)
 
@@ -282,6 +284,7 @@ sentinelai/
 ├── .github/workflows/ci.yml
 ├── docker-compose.yml
 ├── SECURITY.md · CONTRIBUTING.md · CODE_OF_CONDUCT.md · LICENSE
+├── AUTHORS.md · CHANGELOG.md · CITATION.cff
 └── README.md
 ```
 
@@ -292,7 +295,8 @@ sentinelai/
 - [Detection Engine](docs/DETECTION_ENGINE.md) — parsing, feature contract, models, rules, correlation, explainability, evaluation and limitations.
 - [Agent Workflow](docs/AGENT_WORKFLOW.md) — deterministic playbook, tools, recommendations, LLM guardrails, reporting.
 - [Deployment](docs/DEPLOYMENT.md) — local development, Docker Compose, production hardening, troubleshooting.
-- [Security Policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md).
+- [Changelog](CHANGELOG.md) — release history and notable changes.
+- [Security Policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Authors](AUTHORS.md) · [Citation](CITATION.cff).
 
 ## Safety, privacy & responsible AI
 
@@ -313,6 +317,16 @@ SentinelAI is designed as a complete, realistic reference system. Before using i
 - Replace the synthetic feed with curated threat-intelligence providers and enrich the NVD lookups with your own vulnerability data.
 - Add audit logging, observability (OpenTelemetry, metrics, traces) and retention policies.
 
+## Author
+
+**Krishna Thakur** — designer, developer and maintainer of SentinelAI.
+
+- **Email:** [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in)
+- **GitHub:** [@krishna-glitch06](https://github.com/krishna-glitch06)
+- **Repository:** [github.com/krishna-glitch06/sentinelai](https://github.com/krishna-glitch06/sentinelai)
+
+For questions, collaboration, research use or responsible disclosure, reach out by email. If you use SentinelAI in academic work, please cite it using [CITATION.cff](CITATION.cff).
+
 ## License
 
-Released under the [MIT License](LICENSE). Built by [krishna-glitch06](https://github.com/krishna-glitch06).
+Released under the [MIT License](LICENSE). © 2026 **Krishna Thakur**. Built by [Krishna Thakur](https://github.com/krishna-glitch06) · [25thakurkj@rbunagpur.in](mailto:25thakurkj@rbunagpur.in).

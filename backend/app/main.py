@@ -75,6 +75,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         title="SentinelAI API",
         version=resolved_settings.app_version,
         description=API_DESCRIPTION,
+        contact={
+            "name": "Krishna Thakur",
+            "email": "25thakurkj@rbunagpur.in",
+            "url": "https://github.com/krishna-glitch06",
+        },
+        license_info={"name": "MIT", "url": "https://opensource.org/licenses/MIT"},
         lifespan=lifespan,
         docs_url="/docs",
         redoc_url="/redoc",
