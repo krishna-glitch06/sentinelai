@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   backend:
-    name: Backend Ã¢â‚¬â€ lint, tests & model card
+    name: Backend — lint, tests & model card
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -58,7 +58,7 @@ jobs:
           PY
 
   frontend:
-    name: Frontend Ã¢â‚¬â€ typecheck, tests & build
+    name: Frontend — typecheck, tests & build
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -94,7 +94,7 @@ jobs:
           retention-days: 7
 
   docker:
-    name: Docker Ã¢â‚¬â€ image builds
+    name: Docker — image builds
     runs-on: ubuntu-latest
     needs: [backend, frontend]
     steps:
