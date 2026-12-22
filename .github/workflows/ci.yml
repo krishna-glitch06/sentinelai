@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   backend:
-    name: Backend â€” lint, tests & model card
+    name: Backend Ã¢â‚¬â€ lint, tests & model card
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v6
+        uses: astral-sh/setup-uv@v10
         with:
           enable-cache: true
           cache-dependency-glob: backend/uv.lock
@@ -58,7 +58,7 @@ jobs:
           PY
 
   frontend:
-    name: Frontend â€” typecheck, tests & build
+    name: Frontend Ã¢â‚¬â€ typecheck, tests & build
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -87,14 +87,14 @@ jobs:
         run: npm run build
 
       - name: Upload build artefact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: frontend-dist
           path: frontend/dist
           retention-days: 7
 
   docker:
-    name: Docker â€” image builds
+    name: Docker Ã¢â‚¬â€ image builds
     runs-on: ubuntu-latest
     needs: [backend, frontend]
     steps:
