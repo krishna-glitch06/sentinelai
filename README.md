@@ -106,7 +106,7 @@ More detail: [Architecture](docs/ARCHITECTURE.md) · [Detection Engine](docs/DET
 ### Prerequisites
 
 - Python **3.12+** and [uv](https://docs.astral.sh/uv/) (or pip/venv)
-- Node.js **20+** and npm
+- Node.js **22.12+** and npm
 - Optional: Docker + Docker Compose
 
 ### 1. Run the backend

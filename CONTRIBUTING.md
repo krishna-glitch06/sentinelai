@@ -11,7 +11,7 @@ workflow, coding standards and test expectations.
    cd backend
    uv sync --extra dev  # or: python -m venv .venv && pip install -e ".[dev]"
    ```
-3. Frontend (Node 20+):
+3. Frontend (Node 22.12+):
    ```bash
    cd frontend
    npm install

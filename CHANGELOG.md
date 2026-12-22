@@ -67,6 +67,8 @@ developed by [Krishna Thakur](https://github.com/krishna-glitch06).
   checkouts, Docker images and CI.
 - Corrected contributing instructions to use `uv sync --extra dev` and the
   actual frontend npm scripts.
+- Updated frontend tooling to Vitest 5 (Node 22.12+) and GitHub Actions to
+  Node 24 runtimes; `npm audit` now reports zero vulnerabilities.
 
 [Unreleased]: https://github.com/krishna-glitch06/sentinelai/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/krishna-glitch06/sentinelai/releases/tag/v1.0.0

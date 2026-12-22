@@ -10,7 +10,7 @@ SentinelAI runs fully offline with zero configuration. This guide covers local d
 | --- | --- | --- |
 | Python | 3.12+ | Backend |
 | [uv](https://docs.astral.sh/uv/) | latest | Backend dependency management (pip/venv works too) |
-| Node.js / npm | 20+ | Frontend |
+| Node.js / npm | 22.12+ (Node 22 LTS or newer) | Frontend |
 | Docker + Docker Compose | Compose v2 | Container deployment (optional) |
 | `gh` CLI | optional | Pushing to GitHub / CI |
 

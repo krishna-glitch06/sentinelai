@@ -12,7 +12,7 @@ See the [root README](../README.md) for the project overview and backend setup.
 
 ## Quick start
 
-Requires Node.js 20+ (Node 22 recommended).
+Requires Node.js 22.12+ (Node 22 LTS or newer).
 
 ```bash
 npm install
