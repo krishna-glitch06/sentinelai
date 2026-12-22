@@ -1,0 +1,141 @@
+/* ==========================================================================
+   SentinelAI — responsive composition rules
+   ========================================================================== */
+
+@media (max-width: 1320px) {
+  .dashboard-charts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dashboard-charts > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .model-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1180px) {
+  .dashboard-split { grid-template-columns: 1fr; }
+  .case-overview { grid-template-columns: 1fr; }
+  .case-side-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  .sample-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .incident-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1100px) {
+  .analyzer-grid { grid-template-columns: 1fr; }
+  .agent-layout { grid-template-columns: 1fr; }
+  .agent-side { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .agent-side > :first-child { grid-column: 1 / -1; }
+  .intel-top-grid { grid-template-columns: 1fr; }
+  .ml-split { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 1024px) {
+  .hero { grid-template-columns: 1fr; padding: 24px 22px; }
+  .case-header { grid-template-columns: 1fr; gap: 16px; }
+  .case-header-side {
+    padding-left: 0;
+    padding-top: 14px;
+    border-left: 0;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px;
+  }
+  .case-header-side .field { flex: 0 0 200px; }
+  .case-side-facts { flex: 1; min-width: 220px; }
+  .case-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pipeline-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .intel-how-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .reports-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 900px) {
+  .dashboard-charts { grid-template-columns: 1fr; }
+  .dashboard-charts > :last-child:nth-child(odd) { grid-column: auto; }
+  .intel-result-grid { grid-template-columns: 1fr; }
+  .intel-result-side {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  .intel-gauge-card { grid-row: span 2; }
+  .case-side-col { grid-template-columns: 1fr; }
+  .incident-row { flex-wrap: wrap; }
+  .incident-row-side { width: 100%; justify-content: flex-start; flex-wrap: wrap; gap: 16px; padding-left: 4px; }
+  .incident-row-side .row-arrow { margin-left: auto; }
+  .incident-assets { max-width: none; }
+}
+
+@media (max-width: 760px) {
+  .dashboard-charts { grid-template-columns: 1fr; }
+  .dashboard-charts > :last-child:nth-child(odd) { grid-column: auto; }
+  .card-header { flex-direction: column; gap: 8px; }
+  .card-actions { justify-content: flex-start; }
+  .sample-detail { grid-template-columns: 1fr; }
+  .filter-bar { align-items: stretch; }
+  .search-box { flex-basis: 100%; }
+  .compact-field { flex: 1 1 150px; }
+  .compact-field select { flex: 1; min-width: 0; }
+  .mini-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ml-metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .model-card-grid { grid-template-columns: 1fr; }
+  .threshold-grid { grid-template-columns: 1fr; }
+  .intel-result-side { grid-template-columns: 1fr; }
+  .intel-gauge-card { grid-row: auto; }
+  .agent-side { grid-template-columns: 1fr; }
+  .case-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .intel-how-grid { grid-template-columns: 1fr; }
+  .incident-card { padding: 14px; }
+  .incident-card-foot { flex-direction: column; align-items: flex-start; }
+  .incident-card-foot .button-row { width: 100%; }
+  .form-grid { flex-direction: column; align-items: stretch; }
+  .case-topline .button-row { width: 100%; }
+  .timeline-stage { gap: 10px; }
+  .modal-layer { padding: 10px; align-items: flex-end; }
+  .modal { max-height: 92vh; width: 100%; border-radius: 16px 16px 12px 12px; }
+  .drawer-header { padding: 14px 15px 12px; }
+  .drawer-body { padding: 14px 15px 16px; }
+  .drawer-footer { padding: 10px 15px 13px; }
+  .modal-body { padding: 14px 15px 18px; }
+  .table-hint { font-size: 11.5px; }
+}
+
+@media (max-width: 620px) {
+  .incident-card-grid { grid-template-columns: 1fr; gap: 10px; }
+  .pipeline-grid { grid-template-columns: 1fr; }
+  .ml-context,
+  .model-assessment { grid-template-columns: 1fr; }
+  .kv-grid { grid-template-columns: 1fr; }
+  .mini-stats.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .not-found-card,
+  .crash-card { padding: 26px 18px 24px; }
+  .step-timeline li { flex-wrap: wrap; }
+  .tl-time { width: auto; }
+  .hero h2 { font-size: 22px; }
+}
+
+@media (max-width: 480px) {
+  .sample-grid { grid-template-columns: 1fr; }
+  .ml-metrics-grid { grid-template-columns: 1fr; }
+  .case-stats { grid-template-columns: 1fr; }
+  .stat-strip { grid-template-columns: 1fr; }
+  .hero-actions .btn { flex: 1 1 auto; }
+  .report-item { flex-direction: column; align-items: flex-start; }
+  .agent-ready-head .btn { width: 100%; }
+  .modal-layer { padding: 0; }
+  .modal { border-radius: 14px 14px 0 0; max-height: 94vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
