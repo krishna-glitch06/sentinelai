@@ -1,0 +1,70 @@
+# SentinelAI — full stack (backend API + nginx-served frontend).
+#
+#   docker compose up --build          -> http://localhost:8080
+#   docker compose down                -> stop (keeps the SQLite volume)
+#   docker compose down -v             -> stop and delete the SQLite volume
+#
+# Every variable below is optional; the defaults work out of the box.
+# Optional integrations (LLM / NVD) are passed through from the shell or a
+# local .env file — never commit real keys.
+
+name: sentinelai
+
+services:
+  backend:
+    build:
+      context: ./backend
+    image: sentinelai-backend:1.0.0
+    environment:
+      SENTINEL_ENVIRONMENT: ${SENTINEL_ENVIRONMENT:-production}
+      SENTINEL_DATABASE_URL: sqlite:////app/data/sentinelai.db
+      SENTINEL_AUTO_SEED: ${SENTINEL_AUTO_SEED:-true}
+      SENTINEL_AUTO_INVESTIGATE: ${SENTINEL_AUTO_INVESTIGATE:-true}
+      SENTINEL_CORRELATION_WINDOW_MINUTES: ${SENTINEL_CORRELATION_WINDOW_MINUTES:-1440}
+      SENTINEL_ML_ALERT_THRESHOLD: ${SENTINEL_ML_ALERT_THRESHOLD:-0.66}
+      SENTINEL_ANOMALY_ALERT_THRESHOLD: ${SENTINEL_ANOMALY_ALERT_THRESHOLD:-0.80}
+      SENTINEL_CORS_ORIGINS: '${SENTINEL_CORS_ORIGINS:-["http://localhost:8080","http://127.0.0.1:8080"]}'
+      SENTINEL_LLM_API_KEY: ${SENTINEL_LLM_API_KEY:-}
+      SENTINEL_LLM_BASE_URL: ${SENTINEL_LLM_BASE_URL:-https://api.openai.com/v1}
+      SENTINEL_LLM_MODEL: ${SENTINEL_LLM_MODEL:-gpt-4o-mini}
+      SENTINEL_LLM_TIMEOUT_SECONDS: ${SENTINEL_LLM_TIMEOUT_SECONDS:-30}
+      SENTINEL_NVD_ENABLED: ${SENTINEL_NVD_ENABLED:-true}
+      SENTINEL_NVD_TIMEOUT_SECONDS: ${SENTINEL_NVD_TIMEOUT_SECONDS:-6}
+    volumes:
+      - sentinelai-data:/app/data
+    expose:
+      - "8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import sys, urllib.request; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4).status == 200 else 1)"
+      interval: 15s
+      timeout: 5s
+      start_period: 30s
+      retries: 5
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE: ${VITE_API_BASE:-/api/v1}
+    image: sentinelai-frontend:1.0.0
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+    restart: unless-stopped
+
+volumes:
+  sentinelai-data:
+    name: sentinelai-data
