@@ -1,0 +1,128 @@
+[
+  {
+    "indicator_type": "ip",
+    "value": "203.0.113.45",
+    "threat_type": "brute_force",
+    "confidence": 88,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Credential-stuffing and SSH brute-force infrastructure observed in synthetic telemetry.",
+    "tags": ["credential-access", "ssh", "initial-access"]
+  },
+  {
+    "indicator_type": "ip",
+    "value": "198.51.100.23",
+    "threat_type": "exfiltration",
+    "confidence": 93,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Drop server used for large outbound exfiltration over HTTPS.",
+    "tags": ["exfiltration", "c2"]
+  },
+  {
+    "indicator_type": "ip",
+    "value": "203.0.113.99",
+    "threat_type": "c2",
+    "confidence": 95,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Command-and-control endpoint associated with periodic HTTPS beaconing.",
+    "tags": ["command-and-control", "beacon"]
+  },
+  {
+    "indicator_type": "ip",
+    "value": "192.0.2.77",
+    "threat_type": "scanner",
+    "confidence": 82,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Automated reconnaissance host observed probing management and database ports.",
+    "tags": ["discovery", "scanner"]
+  },
+  {
+    "indicator_type": "ip",
+    "value": "203.0.113.140",
+    "threat_type": "phishing",
+    "confidence": 76,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Phishing landing-page host impersonating a file-sharing portal.",
+    "tags": ["initial-access", "phishing"]
+  },
+  {
+    "indicator_type": "domain",
+    "value": "c2-sync.evil",
+    "threat_type": "c2",
+    "confidence": 97,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Beaconing command-and-control domain used by a synthetic implant family.",
+    "tags": ["command-and-control", "beacon"]
+  },
+  {
+    "indicator_type": "domain",
+    "value": "exfil-drop.bad",
+    "threat_type": "exfiltration",
+    "confidence": 91,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Collects exfiltrated archives uploaded over HTTPS.",
+    "tags": ["exfiltration"]
+  },
+  {
+    "indicator_type": "domain",
+    "value": "update-check.top",
+    "threat_type": "c2",
+    "confidence": 80,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Masquerades as a software update service; resolves to known C2 infrastructure in synthetic scenarios.",
+    "tags": ["command-and-control", "masquerading"]
+  },
+  {
+    "indicator_type": "domain",
+    "value": "login-verify-account.xyz",
+    "threat_type": "phishing",
+    "confidence": 86,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Credential-harvesting page mimicking a single sign-on prompt.",
+    "tags": ["initial-access", "phishing", "credentials"]
+  },
+  {
+    "indicator_type": "domain",
+    "value": "beacon-relay.invalid",
+    "threat_type": "c2",
+    "confidence": 89,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Reserved-TLD relay used to simulate beacon resolution in lab environments.",
+    "tags": ["command-and-control", "beacon"]
+  },
+  {
+    "indicator_type": "url",
+    "value": "http://198.51.100.23/upload",
+    "threat_type": "exfiltration",
+    "confidence": 90,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Upload endpoint associated with exfiltration activity.",
+    "tags": ["exfiltration", "upload"]
+  },
+  {
+    "indicator_type": "sha256",
+    "value": "40a1512195aa135519f2ebf3025e411708405545a15698ebed0465c2b6e8156e",
+    "threat_type": "malware",
+    "confidence": 94,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Synthetic dropper hash (generated from a test string; not a live malware sample).",
+    "tags": ["malware", "dropper", "execution"]
+  },
+  {
+    "indicator_type": "sha256",
+    "value": "e27f1a5c0ba2655278bdfe8cd2e9eb97aee5f96a278a5c5d396b0c31a6990247",
+    "threat_type": "c2",
+    "confidence": 92,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Synthetic beacon implant hash (generated from a test string; not a live malware sample).",
+    "tags": ["malware", "command-and-control"]
+  },
+  {
+    "indicator_type": "md5",
+    "value": "96c462ba2978cea83bb29a35b24119e1",
+    "threat_type": "malware",
+    "confidence": 84,
+    "source": "SentinelAI Synthetic Feed",
+    "description": "Synthetic loader hash (generated from a test string; not a live malware sample).",
+    "tags": ["malware", "loader"]
+  }
+]

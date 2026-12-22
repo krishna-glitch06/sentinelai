@@ -3,5 +3,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .ruff_cache/
-data/
+# Runtime database directory only (anchored) — app/data/ holds committed seed data.
+/data/
 .env
